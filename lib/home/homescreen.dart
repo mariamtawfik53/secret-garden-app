@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'plant_detail_page.dart';
-import 'aboutscreen.dart';
+import 'package:final_project/details/plant_detail_page.dart';
+import 'package:final_project/about/aboutscreen.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({super.key});

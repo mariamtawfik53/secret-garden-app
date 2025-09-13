@@ -1,9 +1,8 @@
-import 'package:final_project/homescreen.dart';
 import 'package:flutter/material.dart';
+import 'package:final_project/home/homescreen.dart';
 
-
-class LoginPage extends StatelessWidget {
-  const LoginPage({super.key});
+class SignupPage extends StatelessWidget {
+  const SignupPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -22,6 +21,7 @@ class LoginPage extends StatelessWidget {
             ),
           ),
 
+
           SafeArea(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
@@ -38,7 +38,7 @@ class LoginPage extends StatelessWidget {
                   const SizedBox(height: 100),
 
                   const Text(
-                    "          Login to your account \n     Unlock the beauty of nature!",
+                    "          Create a new account \n     Unlock the beauty of nature!",
                     style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                   ),
 
@@ -75,6 +75,23 @@ class LoginPage extends StatelessWidget {
                     ),
                   ),
 
+                  const SizedBox(height: 40),
+
+                  //Confirm Password TextField
+                  TextField(
+                    obscureText: true,
+                    decoration: InputDecoration(
+                      filled: true,
+                      fillColor: Colors.white.withOpacity(0.8),
+                      hintText: "Confirm Password",
+                      prefixIcon: const Icon(Icons.lock),
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: BorderSide.none,
+                      ),
+                    ),
+                  ),
+
                   const SizedBox(height: 80),
 
                   // Login Button
@@ -87,6 +104,7 @@ class LoginPage extends StatelessWidget {
                           context,
                           MaterialPageRoute(builder: (_) =>  HomePage()),
                         );
+
                       },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: const Color(0xFF493D28),
@@ -99,7 +117,7 @@ class LoginPage extends StatelessWidget {
                           fontWeight: FontWeight.bold,
                         ),
                       ),
-                      child: const Text("Login"),
+                      child: const Text("Create account"),
                     ),
                   ),
                 ],

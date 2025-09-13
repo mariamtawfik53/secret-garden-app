@@ -1,4 +1,4 @@
-import 'package:final_project/signupScreen.dart';
+import 'signupScreen.dart';
 import 'package:flutter/material.dart';
 import 'loginscreen.dart';
 
